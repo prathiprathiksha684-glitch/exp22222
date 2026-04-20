@@ -1,0 +1,9 @@
+git init
+git status
+git remote add origin<repository code>
+git remote -v
+git add .
+git commit -m"initial commit"
+git push -u origin main
+git pull  origin main
+the file nams file.txt
